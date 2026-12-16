@@ -1,0 +1,1081 @@
+{
+  "id": "multi",
+  "name": "Indo-Pacific + Middle East (notional)",
+  "description": "Both theaters at once with Diego Garcia linking them. Shows how CLF capacity and depot access hold up across a two-theater laydown.",
+  "marking": "NOTIONAL - UNCLASSIFIED DEMO DATA. Ship figures, stations and force laydown are illustrative only.",
+  "startTime": "2027-01-01T00:00:00Z",
+  "durationDays": 45,
+  "stepMinutes": 15,
+  "seed": 21,
+  "policy": {
+    "refuelThreshold": 0.6,
+    "reserveFraction": 0.2,
+    "clfReloadThreshold": 0.25,
+    "receiverPatrolKts": 12,
+    "receiverTransitKts": 18,
+    "clfTransitKts": 15,
+    "clfStationKts": 10,
+    "unrepApproachHrs": 0.5,
+    "unrepBreakawayHrs": 0.25,
+    "depotPortHrs": 12,
+    "opTempoMultiplier": 1,
+    "pumpRateMultiplier": 1
+  },
+  "view": {
+    "center": {
+      "lat": 12,
+      "lon": 95
+    },
+    "zoom": 2.4
+  },
+  "zones": [
+    {
+      "id": "ip-z-phil",
+      "name": "Philippine Sea logistics area",
+      "kind": "clf",
+      "polygon": [
+        {
+          "lat": 16,
+          "lon": 128
+        },
+        {
+          "lat": 16,
+          "lon": 139
+        },
+        {
+          "lat": 25,
+          "lon": 139
+        },
+        {
+          "lat": 25,
+          "lon": 128
+        }
+      ]
+    },
+    {
+      "id": "ip-z-palau",
+      "name": "Palau logistics area",
+      "kind": "clf",
+      "polygon": [
+        {
+          "lat": 5,
+          "lon": 129
+        },
+        {
+          "lat": 5,
+          "lon": 138
+        },
+        {
+          "lat": 14,
+          "lon": 138
+        },
+        {
+          "lat": 14,
+          "lon": 129
+        }
+      ]
+    },
+    {
+      "id": "ip-z-guam",
+      "name": "Marianas logistics area",
+      "kind": "clf",
+      "polygon": [
+        {
+          "lat": 11,
+          "lon": 140
+        },
+        {
+          "lat": 11,
+          "lon": 148
+        },
+        {
+          "lat": 19,
+          "lon": 148
+        },
+        {
+          "lat": 19,
+          "lon": 140
+        }
+      ]
+    },
+    {
+      "id": "ip-z-threat",
+      "name": "Notional threat area",
+      "kind": "threat",
+      "polygon": [
+        {
+          "lat": 14,
+          "lon": 112
+        },
+        {
+          "lat": 14,
+          "lon": 122.5
+        },
+        {
+          "lat": 26,
+          "lon": 122.5
+        },
+        {
+          "lat": 26,
+          "lon": 112
+        }
+      ]
+    },
+    {
+      "id": "me-z-nas",
+      "name": "North Arabian Sea logistics area",
+      "kind": "clf",
+      "polygon": [
+        {
+          "lat": 15,
+          "lon": 59
+        },
+        {
+          "lat": 15,
+          "lon": 66
+        },
+        {
+          "lat": 22,
+          "lon": 66
+        },
+        {
+          "lat": 22,
+          "lon": 59
+        }
+      ]
+    },
+    {
+      "id": "me-z-goa",
+      "name": "Gulf of Aden logistics area",
+      "kind": "clf",
+      "polygon": [
+        {
+          "lat": 11.8,
+          "lon": 45.5
+        },
+        {
+          "lat": 11.8,
+          "lon": 52
+        },
+        {
+          "lat": 14.5,
+          "lon": 52
+        },
+        {
+          "lat": 14.5,
+          "lon": 45.5
+        }
+      ]
+    },
+    {
+      "id": "me-z-threat",
+      "name": "Notional threat area",
+      "kind": "threat",
+      "polygon": [
+        {
+          "lat": 25,
+          "lon": 54
+        },
+        {
+          "lat": 25,
+          "lon": 58
+        },
+        {
+          "lat": 28.5,
+          "lon": 58
+        },
+        {
+          "lat": 28.5,
+          "lon": 54
+        }
+      ]
+    }
+  ],
+  "depots": [
+    {
+      "id": "ip-d-guam",
+      "name": "Guam (Apra Harbor)",
+      "position": {
+        "lat": 13.44,
+        "lon": 144.65
+      },
+      "berths": 2,
+      "reloadRateBblPerHr": 10000,
+      "access": "all"
+    },
+    {
+      "id": "ip-d-yoko",
+      "name": "Yokosuka",
+      "position": {
+        "lat": 35.29,
+        "lon": 139.67
+      },
+      "berths": 2,
+      "reloadRateBblPerHr": 10000,
+      "access": "all"
+    },
+    {
+      "id": "ip-d-sasebo",
+      "name": "Sasebo",
+      "position": {
+        "lat": 33.16,
+        "lon": 129.72
+      },
+      "berths": 2,
+      "reloadRateBblPerHr": 10000,
+      "access": "all"
+    },
+    {
+      "id": "ip-d-okinawa",
+      "name": "Okinawa (White Beach)",
+      "position": {
+        "lat": 26.3,
+        "lon": 127.9
+      },
+      "berths": 1,
+      "reloadRateBblPerHr": 10000,
+      "access": "navy-only"
+    },
+    {
+      "id": "ip-d-sing",
+      "name": "Singapore (Sembawang)",
+      "position": {
+        "lat": 1.46,
+        "lon": 103.82
+      },
+      "berths": 2,
+      "reloadRateBblPerHr": 10000,
+      "access": "all"
+    },
+    {
+      "id": "ip-d-darwin",
+      "name": "Darwin",
+      "position": {
+        "lat": -12.47,
+        "lon": 130.85
+      },
+      "berths": 2,
+      "reloadRateBblPerHr": 10000,
+      "access": "all"
+    },
+    {
+      "id": "ip-d-pearl",
+      "name": "Pearl Harbor",
+      "position": {
+        "lat": 21.35,
+        "lon": -157.95
+      },
+      "berths": 3,
+      "reloadRateBblPerHr": 10000,
+      "access": "all"
+    },
+    {
+      "id": "me-d-bahrain",
+      "name": "Bahrain",
+      "position": {
+        "lat": 26.21,
+        "lon": 50.61
+      },
+      "berths": 2,
+      "reloadRateBblPerHr": 10000,
+      "access": "all"
+    },
+    {
+      "id": "me-d-duqm",
+      "name": "Duqm",
+      "position": {
+        "lat": 19.67,
+        "lon": 57.7
+      },
+      "berths": 2,
+      "reloadRateBblPerHr": 10000,
+      "access": "all"
+    },
+    {
+      "id": "me-d-djibouti",
+      "name": "Djibouti",
+      "position": {
+        "lat": 11.6,
+        "lon": 43.14
+      },
+      "berths": 2,
+      "reloadRateBblPerHr": 10000,
+      "access": "all"
+    },
+    {
+      "id": "me-d-fujairah",
+      "name": "Fujairah",
+      "position": {
+        "lat": 25.17,
+        "lon": 56.37
+      },
+      "berths": 2,
+      "reloadRateBblPerHr": 10000,
+      "access": "clf-only"
+    },
+    {
+      "id": "me-d-salalah",
+      "name": "Salalah",
+      "position": {
+        "lat": 16.94,
+        "lon": 54.0
+      },
+      "berths": 1,
+      "reloadRateBblPerHr": 10000,
+      "access": "navy-only"
+    },
+    {
+      "id": "me-d-souda",
+      "name": "Souda Bay",
+      "position": {
+        "lat": 35.49,
+        "lon": 24.15
+      },
+      "berths": 2,
+      "reloadRateBblPerHr": 10000,
+      "access": "all"
+    },
+    {
+      "id": "d-dg",
+      "name": "Diego Garcia",
+      "position": {
+        "lat": -7.31,
+        "lon": 72.41
+      },
+      "berths": 2,
+      "reloadRateBblPerHr": 10000,
+      "access": "all"
+    }
+  ],
+  "clfShips": [
+    {
+      "id": "ip-clf-1",
+      "name": "T-AO Oiler 1",
+      "classId": "T-AO",
+      "zoneId": "ip-z-phil",
+      "station": {
+        "lat": 20,
+        "lon": 132
+      }
+    },
+    {
+      "id": "ip-clf-2",
+      "name": "T-AO Oiler 2",
+      "classId": "T-AO",
+      "zoneId": "ip-z-palau",
+      "station": {
+        "lat": 10,
+        "lon": 133
+      }
+    },
+    {
+      "id": "ip-clf-3",
+      "name": "T-AKE Supply 1",
+      "classId": "T-AKE",
+      "zoneId": "ip-z-guam",
+      "station": {
+        "lat": 16,
+        "lon": 143
+      }
+    },
+    {
+      "id": "me-clf-1",
+      "name": "T-AO Oiler 4",
+      "classId": "T-AO",
+      "zoneId": "me-z-nas",
+      "station": {
+        "lat": 19,
+        "lon": 63
+      }
+    },
+    {
+      "id": "me-clf-2",
+      "name": "T-AO Oiler 5",
+      "classId": "T-AO",
+      "zoneId": "me-z-goa",
+      "station": {
+        "lat": 13,
+        "lon": 49
+      }
+    },
+    {
+      "id": "me-clf-3",
+      "name": "T-AKE Supply 2",
+      "classId": "T-AKE",
+      "zoneId": "me-z-nas",
+      "station": {
+        "lat": 16.5,
+        "lon": 60.5
+      }
+    }
+  ],
+  "receivers": [
+    {
+      "id": "ip-csg1-1",
+      "name": "CSG-1 CVN-1",
+      "classId": "CVN",
+      "patrol": [
+        {
+          "lat": 20.0,
+          "lon": 127.5
+        },
+        {
+          "lat": 21.2,
+          "lon": 126.3
+        },
+        {
+          "lat": 20.0,
+          "lon": 125.1
+        },
+        {
+          "lat": 18.8,
+          "lon": 126.3
+        }
+      ]
+    },
+    {
+      "id": "ip-csg1-2",
+      "name": "CSG-1 CG-2",
+      "classId": "CG",
+      "patrol": [
+        {
+          "lat": 21.03,
+          "lon": 127.08
+        },
+        {
+          "lat": 21.17,
+          "lon": 125.39
+        },
+        {
+          "lat": 19.48,
+          "lon": 125.24
+        },
+        {
+          "lat": 19.33,
+          "lon": 126.94
+        }
+      ]
+    },
+    {
+      "id": "ip-csg1-3",
+      "name": "CSG-1 DDG-3",
+      "classId": "DDG",
+      "patrol": [
+        {
+          "lat": 21.46,
+          "lon": 126.08
+        },
+        {
+          "lat": 20.48,
+          "lon": 124.69
+        },
+        {
+          "lat": 19.09,
+          "lon": 125.67
+        },
+        {
+          "lat": 20.07,
+          "lon": 127.06
+        }
+      ]
+    },
+    {
+      "id": "ip-csg1-4",
+      "name": "CSG-1 DDG-4",
+      "classId": "DDG",
+      "patrol": [
+        {
+          "lat": 21.08,
+          "lon": 125.1
+        },
+        {
+          "lat": 19.44,
+          "lon": 124.67
+        },
+        {
+          "lat": 19.01,
+          "lon": 126.31
+        },
+        {
+          "lat": 20.65,
+          "lon": 126.74
+        }
+      ]
+    },
+    {
+      "id": "ip-csg1-5",
+      "name": "CSG-1 DDG-5",
+      "classId": "DDG",
+      "patrol": [
+        {
+          "lat": 20.17,
+          "lon": 124.67
+        },
+        {
+          "lat": 18.64,
+          "lon": 125.4
+        },
+        {
+          "lat": 19.37,
+          "lon": 126.93
+        },
+        {
+          "lat": 20.9,
+          "lon": 126.21
+        }
+      ]
+    },
+    {
+      "id": "ip-arg1-1",
+      "name": "ARG-1 LHD-1",
+      "classId": "LHD",
+      "patrol": [
+        {
+          "lat": 25.5,
+          "lon": 131.3
+        },
+        {
+          "lat": 26.5,
+          "lon": 130.3
+        },
+        {
+          "lat": 25.5,
+          "lon": 129.3
+        },
+        {
+          "lat": 24.5,
+          "lon": 130.3
+        }
+      ]
+    },
+    {
+      "id": "ip-arg1-2",
+      "name": "ARG-1 DDG-2",
+      "classId": "DDG",
+      "patrol": [
+        {
+          "lat": 26.4,
+          "lon": 130.93
+        },
+        {
+          "lat": 26.52,
+          "lon": 129.52
+        },
+        {
+          "lat": 25.11,
+          "lon": 129.4
+        },
+        {
+          "lat": 24.99,
+          "lon": 130.81
+        }
+      ]
+    },
+    {
+      "id": "ip-arg1-3",
+      "name": "ARG-1 DDG-3",
+      "classId": "DDG",
+      "patrol": [
+        {
+          "lat": 26.76,
+          "lon": 130.05
+        },
+        {
+          "lat": 25.94,
+          "lon": 128.89
+        },
+        {
+          "lat": 24.79,
+          "lon": 129.71
+        },
+        {
+          "lat": 25.6,
+          "lon": 130.86
+        }
+      ]
+    },
+    {
+      "id": "ip-sag1-1",
+      "name": "SAG-1 DDG-1",
+      "classId": "DDG",
+      "patrol": [
+        {
+          "lat": 20.5,
+          "lon": 124.6
+        },
+        {
+          "lat": 21.3,
+          "lon": 123.8
+        },
+        {
+          "lat": 20.5,
+          "lon": 123.0
+        },
+        {
+          "lat": 19.7,
+          "lon": 123.8
+        }
+      ]
+    },
+    {
+      "id": "ip-sag1-2",
+      "name": "SAG-1 DDG-2",
+      "classId": "DDG",
+      "patrol": [
+        {
+          "lat": 21.27,
+          "lon": 124.27
+        },
+        {
+          "lat": 21.36,
+          "lon": 123.15
+        },
+        {
+          "lat": 20.24,
+          "lon": 123.05
+        },
+        {
+          "lat": 20.14,
+          "lon": 124.18
+        }
+      ]
+    },
+    {
+      "id": "ip-sag1-3",
+      "name": "SAG-1 DDG-3",
+      "classId": "DDG",
+      "patrol": [
+        {
+          "lat": 21.56,
+          "lon": 123.51
+        },
+        {
+          "lat": 20.91,
+          "lon": 122.59
+        },
+        {
+          "lat": 19.98,
+          "lon": 123.24
+        },
+        {
+          "lat": 20.64,
+          "lon": 124.16
+        }
+      ]
+    },
+    {
+      "id": "ip-sag1-4",
+      "name": "SAG-1 DDG-4",
+      "classId": "DDG",
+      "patrol": [
+        {
+          "lat": 21.23,
+          "lon": 122.8
+        },
+        {
+          "lat": 20.14,
+          "lon": 122.51
+        },
+        {
+          "lat": 19.85,
+          "lon": 123.61
+        },
+        {
+          "lat": 20.95,
+          "lon": 123.89
+        }
+      ]
+    },
+    {
+      "id": "ip-sag2-1",
+      "name": "SAG-2 DDG-1",
+      "classId": "DDG",
+      "patrol": [
+        {
+          "lat": 12.0,
+          "lon": 128.6
+        },
+        {
+          "lat": 12.8,
+          "lon": 127.8
+        },
+        {
+          "lat": 12.0,
+          "lon": 127.0
+        },
+        {
+          "lat": 11.2,
+          "lon": 127.8
+        }
+      ]
+    },
+    {
+      "id": "ip-sag2-2",
+      "name": "SAG-2 DDG-2",
+      "classId": "DDG",
+      "patrol": [
+        {
+          "lat": 12.77,
+          "lon": 128.27
+        },
+        {
+          "lat": 12.86,
+          "lon": 127.15
+        },
+        {
+          "lat": 11.74,
+          "lon": 127.05
+        },
+        {
+          "lat": 11.64,
+          "lon": 128.18
+        }
+      ]
+    },
+    {
+      "id": "ip-sag2-3",
+      "name": "SAG-2 CG-3",
+      "classId": "CG",
+      "patrol": [
+        {
+          "lat": 13.06,
+          "lon": 127.51
+        },
+        {
+          "lat": 12.41,
+          "lon": 126.59
+        },
+        {
+          "lat": 11.48,
+          "lon": 127.24
+        },
+        {
+          "lat": 12.14,
+          "lon": 128.16
+        }
+      ]
+    },
+    {
+      "id": "ip-lcs-1",
+      "name": "LCS Div LCS-1",
+      "classId": "LCS",
+      "patrol": [
+        {
+          "lat": 6.0,
+          "lon": 109.3
+        },
+        {
+          "lat": 7.0,
+          "lon": 108.3
+        },
+        {
+          "lat": 6.0,
+          "lon": 107.3
+        },
+        {
+          "lat": 5.0,
+          "lon": 108.3
+        }
+      ]
+    },
+    {
+      "id": "ip-lcs-2",
+      "name": "LCS Div LCS-2",
+      "classId": "LCS",
+      "patrol": [
+        {
+          "lat": 6.9,
+          "lon": 108.93
+        },
+        {
+          "lat": 7.02,
+          "lon": 107.52
+        },
+        {
+          "lat": 5.61,
+          "lon": 107.4
+        },
+        {
+          "lat": 5.49,
+          "lon": 108.81
+        }
+      ]
+    },
+    {
+      "id": "me-csg2-1",
+      "name": "CSG-2 CVN-1",
+      "classId": "CVN",
+      "patrol": [
+        {
+          "lat": 21.5,
+          "lon": 63.3
+        },
+        {
+          "lat": 22.5,
+          "lon": 62.3
+        },
+        {
+          "lat": 21.5,
+          "lon": 61.3
+        },
+        {
+          "lat": 20.5,
+          "lon": 62.3
+        }
+      ]
+    },
+    {
+      "id": "me-csg2-2",
+      "name": "CSG-2 CG-2",
+      "classId": "CG",
+      "patrol": [
+        {
+          "lat": 22.4,
+          "lon": 62.93
+        },
+        {
+          "lat": 22.52,
+          "lon": 61.52
+        },
+        {
+          "lat": 21.11,
+          "lon": 61.4
+        },
+        {
+          "lat": 20.99,
+          "lon": 62.81
+        }
+      ]
+    },
+    {
+      "id": "me-csg2-3",
+      "name": "CSG-2 DDG-3",
+      "classId": "DDG",
+      "patrol": [
+        {
+          "lat": 22.76,
+          "lon": 62.05
+        },
+        {
+          "lat": 21.94,
+          "lon": 60.89
+        },
+        {
+          "lat": 20.79,
+          "lon": 61.71
+        },
+        {
+          "lat": 21.6,
+          "lon": 62.86
+        }
+      ]
+    },
+    {
+      "id": "me-csg2-4",
+      "name": "CSG-2 DDG-4",
+      "classId": "DDG",
+      "patrol": [
+        {
+          "lat": 22.41,
+          "lon": 61.2
+        },
+        {
+          "lat": 21.04,
+          "lon": 60.84
+        },
+        {
+          "lat": 20.68,
+          "lon": 62.21
+        },
+        {
+          "lat": 22.05,
+          "lon": 62.57
+        }
+      ]
+    },
+    {
+      "id": "me-red-1",
+      "name": "Red Sea DDG-1",
+      "classId": "DDG",
+      "patrol": [
+        {
+          "lat": 19.0,
+          "lon": 39.8
+        },
+        {
+          "lat": 19.5,
+          "lon": 39.3
+        },
+        {
+          "lat": 19.0,
+          "lon": 38.8
+        },
+        {
+          "lat": 18.5,
+          "lon": 39.3
+        }
+      ]
+    },
+    {
+      "id": "me-red-2",
+      "name": "Red Sea DDG-2",
+      "classId": "DDG",
+      "patrol": [
+        {
+          "lat": 19.57,
+          "lon": 39.54
+        },
+        {
+          "lat": 19.63,
+          "lon": 38.84
+        },
+        {
+          "lat": 18.93,
+          "lon": 38.78
+        },
+        {
+          "lat": 18.87,
+          "lon": 39.48
+        }
+      ]
+    },
+    {
+      "id": "me-goo-1",
+      "name": "Gulf of Oman DDG-1",
+      "classId": "DDG",
+      "patrol": [
+        {
+          "lat": 24.5,
+          "lon": 59.3
+        },
+        {
+          "lat": 24.8,
+          "lon": 59.0
+        },
+        {
+          "lat": 24.5,
+          "lon": 58.7
+        },
+        {
+          "lat": 24.2,
+          "lon": 59.0
+        }
+      ]
+    },
+    {
+      "id": "me-goo-2",
+      "name": "Gulf of Oman DDG-2",
+      "classId": "DDG",
+      "patrol": [
+        {
+          "lat": 24.95,
+          "lon": 59.09
+        },
+        {
+          "lat": 24.98,
+          "lon": 58.67
+        },
+        {
+          "lat": 24.56,
+          "lon": 58.63
+        },
+        {
+          "lat": 24.52,
+          "lon": 59.06
+        }
+      ]
+    },
+    {
+      "id": "me-ag-1",
+      "name": "Arabian Gulf DDG-1",
+      "classId": "DDG",
+      "patrol": [
+        {
+          "lat": 27.0,
+          "lon": 51.7
+        },
+        {
+          "lat": 27.4,
+          "lon": 51.3
+        },
+        {
+          "lat": 27.0,
+          "lon": 50.9
+        },
+        {
+          "lat": 26.6,
+          "lon": 51.3
+        }
+      ]
+    },
+    {
+      "id": "me-ag-2",
+      "name": "Arabian Gulf LCS-2",
+      "classId": "LCS",
+      "patrol": [
+        {
+          "lat": 27.51,
+          "lon": 51.47
+        },
+        {
+          "lat": 27.56,
+          "lon": 50.9
+        },
+        {
+          "lat": 26.99,
+          "lon": 50.86
+        },
+        {
+          "lat": 26.95,
+          "lon": 51.42
+        }
+      ]
+    },
+    {
+      "id": "me-arg2-1",
+      "name": "ARG-2 LHD-1",
+      "classId": "LHD",
+      "patrol": [
+        {
+          "lat": 14.0,
+          "lon": 56.1
+        },
+        {
+          "lat": 14.8,
+          "lon": 55.3
+        },
+        {
+          "lat": 14.0,
+          "lon": 54.5
+        },
+        {
+          "lat": 13.2,
+          "lon": 55.3
+        }
+      ]
+    },
+    {
+      "id": "me-arg2-2",
+      "name": "ARG-2 DDG-2",
+      "classId": "DDG",
+      "patrol": [
+        {
+          "lat": 14.77,
+          "lon": 55.77
+        },
+        {
+          "lat": 14.86,
+          "lon": 54.65
+        },
+        {
+          "lat": 13.74,
+          "lon": 54.55
+        },
+        {
+          "lat": 13.64,
+          "lon": 55.68
+        }
+      ]
+    }
+  ]
+}
