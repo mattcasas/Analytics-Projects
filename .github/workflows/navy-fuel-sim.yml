@@ -1,0 +1,50 @@
+# Tests the CLF fuel simulator on every change and publishes the demo to GitHub Pages from main.
+# One-time setup: repository Settings > Pages > Source: "GitHub Actions".
+name: CLF fuel simulator
+
+on:
+  push:
+    branches: [main]
+    paths: ['navy-fuel-sim/**', '.github/workflows/navy-fuel-sim.yml']
+  pull_request:
+    paths: ['navy-fuel-sim/**', '.github/workflows/navy-fuel-sim.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: navy-fuel-sim
+
+jobs:
+  test-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: navy-fuel-sim/package-lock.json
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name != 'pull_request'
+        with:
+          path: navy-fuel-sim/dist
+
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: test-and-build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
